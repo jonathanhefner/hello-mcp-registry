@@ -3,7 +3,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 
 const server = new McpServer({
   name: "hello-mcp-registry",
-  version: "0.1.0"
+  version: "0.1.1"
 });
 
 server.registerPrompt("hello",

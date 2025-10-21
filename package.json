@@ -1,12 +1,16 @@
 {
-  "name": "hello-mcp-registry",
-  "version": "0.1.0",
+  "name": "@jonathanhefner/hello-mcp-registry",
+  "version": "0.1.1",
   "description": "A simple MCP server.",
   "keywords": [
     "mcp"
   ],
   "author": "",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jonathanhefner/hello-mcp-registry.git"
+  },
   "type": "module",
   "exports": "./dist/index.js",
   "types": "./dist/index.d.ts",
