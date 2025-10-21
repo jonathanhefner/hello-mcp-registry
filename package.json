@@ -1,6 +1,7 @@
 {
   "name": "@jonathanhefner/hello-mcp-registry",
   "version": "0.1.1",
+  "mcpName": "io.github.jonathanhefner/hello-mcp-registry",
   "description": "A simple MCP server.",
   "keywords": [
     "mcp"
