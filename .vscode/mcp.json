@@ -1,6 +1,6 @@
 {
   "servers": {
-    "my-mcp-server": {
+    "hello-mcp-registry": {
       "type": "stdio",
       "command": "npm",
       "args": ["run", "--silent", "dev"]

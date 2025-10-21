@@ -1,7 +1,7 @@
 {
-  "name": "my-mcp-server",
+  "name": "hello-mcp-registry",
   "version": "0.1.0",
-  "description": "",
+  "description": "A simple MCP server.",
   "keywords": [
     "mcp"
   ],
